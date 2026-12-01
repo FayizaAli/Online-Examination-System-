@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225040088
+# Name:Fayiza M
+# Date:01/12/2026
 
 
 # AIM:
@@ -37,6 +37,7 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="1106" height="801" alt="image" src="https://github.com/user-attachments/assets/0c2a6ce9-f1e5-4647-928c-cb89adba698d" />
 
 
 
@@ -57,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1102" height="790" alt="image" src="https://github.com/user-attachments/assets/9d9a43de-a575-48ae-abda-d875e6eb7f3c" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -65,6 +67,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1107" height="795" alt="image" src="https://github.com/user-attachments/assets/29cdd1d6-15ac-4e54-8c82-fb9850da65e3" />
 
 
 
@@ -79,6 +82,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1106" height="800" alt="image" src="https://github.com/user-attachments/assets/8ff443f1-2626-4eaf-bc4c-7def9cf7b461" />
 
 
 
@@ -95,6 +99,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="1105" height="797" alt="image" src="https://github.com/user-attachments/assets/2fc4e7a9-c753-4a4b-8776-223a5a120439" />
 
 
 
@@ -116,6 +121,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1107" height="795" alt="image" src="https://github.com/user-attachments/assets/14a5c712-162c-429b-bdbe-4888e1bad4ad" />
 
 
 
